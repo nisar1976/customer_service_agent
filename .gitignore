@@ -1,0 +1,27 @@
+# Secrets and credentials
+.env
+*.key
+
+# Runtime data
+store_db.json
+
+# Logs
+*.log
+notebook.log
+
+# Build artifacts
+__pycache__/
+*.pyc
+
+# IDE / local config
+.claude/
+
+# Excluded docs (kept locally only)
+skills.md
+specification.md
+
+# Demo notebook with outputs (too large)
+agent_code_planner_demo.ipynb
+
+# Misc
+*.pdf
